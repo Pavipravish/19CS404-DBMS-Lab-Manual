@@ -1,161 +1,59 @@
-# Experiment 4: Aggregate Functions, Group By and Having Clause
-
-## AIM
-To study and implement aggregate functions, GROUP BY, and HAVING clause with suitable examples.
-
-## THEORY
-
-### Aggregate Functions
-These perform calculations on a set of values and return a single value.
-
-- **MIN()** – Smallest value  
-- **MAX()** – Largest value  
-- **COUNT()** – Number of rows  
-- **SUM()** – Total of values  
-- **AVG()** – Average of values
-
-**Syntax:**
-```sql
-SELECT AGG_FUNC(column_name) FROM table_name WHERE condition;
-```
-### GROUP BY
-Groups records with the same values in specified columns.
-**Syntax:**
-```sql
-SELECT column_name, AGG_FUNC(column_name)
-FROM table_name
-GROUP BY column_name;
-```
-### HAVING
-Filters the grouped records based on aggregate conditions.
-**Syntax:**
-```sql
-SELECT column_name, AGG_FUNC(column_name)
-FROM table_name
-GROUP BY column_name
-HAVING condition;
-```
-
-**Question 1**
---
--- Paste Question 1 here
+# Experiment 3: DML Commands
+<img width="1215" height="476" alt="image" src="https://github.com/user-attachments/assets/ba3acfac-c254-4346-82ce-7517c82cd66c" />
 
 ```sql
--- Paste your SQL code below for Question 1
+delete from customer
+where  CUST_COUNTRY not in ( 'India', 'USA');
 ```
 
 **Output:**
 
-![Output1](output.png)
-
-**Question 2**
----
--- Paste Question 2 here
-
-```sql
--- Paste your SQL code below for Question 2
-```
-
-**Output:**
-
-![Output2](output.png)
-
-**Question 3**
----
--- Paste Question 3 here
-
-```sql
--- Paste your SQL code below for Question 3
-```
-
-**Output:**
-
-![Output3](output.png)
-
-**Question 4**
----
--- Paste Question 4 here
-
-```sql
--- Paste your SQL code below for Question 4
-```
-
-**Output:**
-
-![Output4](output.png)
-
-**Question 5**
----
--- Paste Question 5 here
-
-```sql
--- Paste your SQL code below for Question 5
-```
-
-**Output:**
-
-![Output5](output.png)
-
-**Question 6**
----
--- Paste Question 6 here
-
-```sql
--- Paste your SQL code below for Question 6
-```
-
-**Output:**
-
-![Output6](output.png)
-
-**Question 7**
----
--- Paste Question 7 here
-
-```sql
--- Paste your SQL code below for Question 7
-```
-
-**Output:**
-
-![Output7](output.png)
+<img width="1209" height="555" alt="image" src="https://github.com/user-attachments/assets/3830c607-26cd-4be1-b7da-876e1f69df31" />
 
 **Question 8**
 ---
--- Paste Question 8 here
+<img width="1223" height="279" alt="image" src="https://github.com/user-attachments/assets/8dcb7e24-8e3c-4b8c-bf7c-16d4eb8e14c4" />
 
 ```sql
--- Paste your SQL code below for Question 8
+delete from customer 
+where OPENING_AMT between 4000 and 6000;
 ```
 
 **Output:**
 
-![Output8](output.png)
+<img width="1184" height="612" alt="image" src="https://github.com/user-attachments/assets/f1793811-8551-4cd3-bf11-f0748caac85c" />
 
 **Question 9**
 ---
--- Paste Question 9 here
+<img width="1212" height="306" alt="image" src="https://github.com/user-attachments/assets/4a61b39d-3c41-4ca7-8a14-d3ff16d80791" />
 
 ```sql
--- Paste your SQL code below for Question 9
+delete from customer
+where (grade>2 and payment_amt<(select avg(payment_amt)
+from customer))
+or outstanding_amt>8000;
 ```
 
 **Output:**
 
-![Output9](output.png)
+<img width="1183" height="659" alt="image" src="https://github.com/user-attachments/assets/76daa8f9-f73f-4d8f-8124-af3b40bce3c5" />
 
 **Question 10**
 ---
--- Paste Question 10 here
+<img width="1207" height="301" alt="image" src="https://github.com/user-attachments/assets/85360bfc-eccb-4a75-8348-d0b1fad0dfa3" />
 
 ```sql
--- Paste your SQL code below for Question 10
+delete from customer
+where GRADE >=2;
 ```
 
 **Output:**
 
-![Output10](output.png)
+<img width="693" height="534" alt="image" src="https://github.com/user-attachments/assets/4bc3fa7c-8139-429a-b9cb-b883857a54b7" />
+
+## Grade
+<img width="1350" height="70" alt="image" src="https://github.com/user-attachments/assets/2cbe5762-511e-4f8c-bcde-226f1ab63609" />
 
 
 ## RESULT
-Thus, the SQL queries to implement aggregate functions, GROUP BY, and HAVING clause have been executed successfully.
+Thus, the SQL queries to implement DML commands have been executed successfully.
